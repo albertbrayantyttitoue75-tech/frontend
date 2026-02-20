@@ -1,0 +1,11 @@
+1. Dossier handlers/
+C’est ici que tu mets toutes les fonctions qui répondent aux requêtes HTTP.
+
+Chaque fichier peut regrouper des endpoints liés à une fonctionnalité :
+
+auth.go → endpoints /register et /login.
+
+todo.go → endpoints CRUD pour les todos.
+
+Pourquoi : ça sépare la logique métier (auth, todos) du reste du projet.
+2 dans le dossier database.go qu on fais la connexion de go a postgresql et gorm
